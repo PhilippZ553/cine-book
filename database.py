@@ -3,8 +3,8 @@ from sqlalchemy.orm import sessionmaker
 from sqlmodel.ext.asyncio.session import AsyncSession
 from sqlmodel import SQLModel
 
-# Database URL
-DATABASE_URL = "postgresql+asyncpg://phil:super_password@localhost:5432/cinebook_db"
+# Database URL (temporary)
+DATABASE_URL = "postgresql+asyncpg://philipp:super_password@localhost:5432/cinebook_db"
 
 # DB-engine async
 engine = create_async_engine(DATABASE_URL, echo=True, future=True)
